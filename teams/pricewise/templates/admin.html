@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Admin | Price Pulse AI</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f7f5;
+            color: #26332b;
+        }
+
+        header {
+            background: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        header h2 {
+            color: #159957;
+        }
+
+        .logout {
+            text-decoration: none;
+            background: #159957;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 7px;
+            font-size: 14px;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .welcome {
+            margin-bottom: 25px;
+        }
+
+        .welcome h1 {
+            font-size: 27px;
+            margin-bottom: 8px;
+        }
+
+        .welcome p {
+            color: #777;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+        }
+
+        .card h3 {
+            font-size: 17px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #777;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 18px;
+            color: #159957;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .profile {
+            margin-top: 25px;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        .profile h3 {
+            margin-bottom: 15px;
+        }
+
+        .profile p {
+            margin: 10px 0;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Price Pulse AI</h2>
+    <a class="logout" href="{{ url_for('logout') }}">Logout</a>
+</header>
+
+<main>
+
+    <section class="welcome">
+        <h1>Welcome, {{ business.business_name }}!</h1>
+        <p>Manage your business pricing and performance.</p>
+    </section>
+
+    <section class="grid">
+
+        <div class="card">
+            <h3>Product Management</h3>
+            <p>Add, update and manage your business products.</p>
+            <a href="#">Manage Products →</a>
+        </div>
+
+        <div class="card">
+            <h3>Competitor Management</h3>
+            <p>Manage competitor listings and market prices.</p>
+            <a href="#">Manage Competitors →</a>
+        </div>
+
+        <div class="card">
+            <h3>Sales Management</h3>
+            <p>Track monthly sales and product performance.</p>
+            <a href="#">Manage Sales →</a>
+        </div>
+
+        <div class="card">
+            <h3>Pricing Intelligence</h3>
+            <p>Review safe prices and pricing recommendations.</p>
+            <a href="{{ url_for('dashboard') }}">Open Dashboard →</a>
+        </div>
+
+    </section>
+
+    <section class="profile">
+        <h3>Business Profile</h3>
+
+        <p><strong>Business Name:</strong> {{ business.business_name }}</p>
+        <p><strong>Email:</strong> {{ business.email }}</p>
+
+    </section>
+
+</main>
+
+</body>
+</html>

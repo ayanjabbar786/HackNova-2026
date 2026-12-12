@@ -1,0 +1,9 @@
+sku,product_name,category,pack_size,unit,cost_inr,current_price_inr,stock_units
+GL001,Organic Turmeric Powder,Spices,200,g,78,149,320
+GL002,Organic Jaggery Powder,Sweeteners,500,g,62,99,540
+GL003,Cold Pressed Groundnut Oil,Oils,1000,ml,235,399,150
+GL004,Organic Moong Dal,Pulses,1000,g,128,169,410
+GL005,Raw Forest Honey,Sweeteners,250,g,140,349,95
+GL006,Organic Brown Rice,Grains,1000,g,82,145,600
+GL007,A2 Cow Ghee,Dairy,500,ml,520,749,70
+GL008,Organic Rolled Oats,Grains,500,g,70,189,260
